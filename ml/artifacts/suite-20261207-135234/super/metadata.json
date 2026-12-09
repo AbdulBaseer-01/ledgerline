@@ -1,0 +1,510 @@
+{
+  "version": "super-20261207-135234",
+  "suite": "suite-20261207-135234",
+  "engine": "super",
+  "benchmark": "synthetic",
+  "model_name": "Super Model 20261207-135234",
+  "trained_at": "2026-12-07T13:53:22.971631+00:00",
+  "horizon_days": 90,
+  "supported_horizons": [
+    7,
+    14,
+    30,
+    60,
+    90
+  ],
+  "duration_seconds": 52.5,
+  "validation": {
+    "scheme": "5 rolling origins, 90 days each: meta-train 1, validation 2, test 2. Each origin's model is trained only on days before it. The meta-learner for an origin is fitted on the engines' out-of-fold forecasts from earlier origins only; the deployed meta-learner is refitted on all of them.",
+    "folds": [
+      {
+        "origin": "2023-10-09",
+        "role": "meta",
+        "train_end": "2023-10-08",
+        "test_start": "2023-10-09",
+        "test_end": "2024-01-06"
+      },
+      {
+        "origin": "2024-01-07",
+        "role": "validation",
+        "train_end": "2024-01-06",
+        "test_start": "2024-01-07",
+        "test_end": "2024-04-05"
+      },
+      {
+        "origin": "2024-04-06",
+        "role": "validation",
+        "train_end": "2024-04-05",
+        "test_start": "2024-04-06",
+        "test_end": "2024-07-04"
+      },
+      {
+        "origin": "2024-07-05",
+        "role": "test",
+        "train_end": "2024-07-04",
+        "test_start": "2024-07-05",
+        "test_end": "2024-10-02"
+      },
+      {
+        "origin": "2024-10-03",
+        "role": "test",
+        "train_end": "2024-10-02",
+        "test_start": "2024-10-03",
+        "test_end": "2024-12-31"
+      }
+    ],
+    "start": "2024-01-07",
+    "end": "2024-07-04",
+    "test_start": "2024-07-05",
+    "test_end": "2024-12-31"
+  },
+  "metrics": {
+    "mae": 3.72610578717825,
+    "rmse": 7.406871036406159,
+    "wape": 57.076721511275935,
+    "smape": 83.88645789094372,
+    "bias": 8.449266270037446
+  },
+  "validation_metrics": {
+    "mae": 4.658174706514233,
+    "rmse": 9.470536920646898,
+    "wape": 58.41310517312477,
+    "smape": 88.63614383223265,
+    "bias": -12.664082305468254
+  },
+  "test_metrics": {
+    "mae": 3.72610578717825,
+    "rmse": 7.406871036406159,
+    "wape": 57.076721511275935,
+    "smape": 83.88645789094372,
+    "bias": 8.449266270037446
+  },
+  "metrics_by_horizon": {
+    "d1-7": {
+      "mae": 4.363562196139743,
+      "rmse": 7.686971511719707,
+      "wape": 58.64627591611814,
+      "smape": 92.79371674173285,
+      "bias": -5.302768964817535
+    },
+    "d8-14": {
+      "mae": 4.448560363261907,
+      "rmse": 9.207652800064636,
+      "wape": 68.3142724888483,
+      "smape": 99.47039763377316,
+      "bias": 7.357068137513433
+    },
+    "d15-30": {
+      "mae": 4.059983144833029,
+      "rmse": 7.724251849812006,
+      "wape": 70.92964183875719,
+      "smape": 89.87343373612437,
+      "bias": 21.502637611041113
+    },
+    "d31-60": {
+      "mae": 3.3119519152516204,
+      "rmse": 7.189193567877466,
+      "wape": 53.82856385962002,
+      "smape": 80.71941469793131,
+      "bias": 10.96694446665506
+    },
+    "d61-90": {
+      "mae": 3.644879171845129,
+      "rmse": 6.892758206539456,
+      "wape": 51.166172815919154,
+      "smape": 78.1458342946821,
+      "bias": 4.265270204919079
+    }
+  },
+  "metrics_by_window": {
+    "7": {
+      "mae": 4.363562196139743,
+      "rmse": 7.686971511719707,
+      "wape": 58.64627591611814,
+      "smape": 92.79371674173285,
+      "bias": -5.302768964817535,
+      "total_wape": 37.98420720874696
+    },
+    "14": {
+      "mae": 4.4060612797008245,
+      "rmse": 8.481462170773636,
+      "wape": 63.1585575929811,
+      "smape": 96.13205718775299,
+      "bias": 0.6058751435229415,
+      "total_wape": 38.87036800415912
+    },
+    "30": {
+      "mae": 4.221486274438,
+      "rmse": 8.086445189304726,
+      "wape": 66.91920117999472,
+      "smape": 92.79412468021773,
+      "bias": 10.718399120538558,
+      "total_wape": 21.24914633843824
+    },
+    "60": {
+      "mae": 3.76671909484481,
+      "rmse": 7.650983595461445,
+      "wape": 60.455589573969306,
+      "smape": 86.75676968907452,
+      "bias": 10.841120462858678,
+      "total_wape": 17.60820999999409
+    },
+    "90": {
+      "mae": 3.72610578717825,
+      "rmse": 7.406871036406159,
+      "wape": 57.076721511275935,
+      "smape": 83.8864578909437,
+      "bias": 8.449266270037446,
+      "total_wape": 16.94658313758099
+    }
+  },
+  "folds_metrics": {
+    "2024-01-07": {
+      "role": "validation",
+      "mae": 5.293945268651531,
+      "rmse": 10.299897062938268,
+      "wape": 64.14743509641707,
+      "smape": 94.21495455085086,
+      "bias": -13.593163164539202
+    },
+    "2024-04-06": {
+      "role": "validation",
+      "mae": 4.022404144376934,
+      "rmse": 8.561206668662292,
+      "wape": 52.26415394522484,
+      "smape": 83.05733311361445,
+      "bias": -11.667824160990465
+    },
+    "2024-07-05": {
+      "role": "test",
+      "mae": 4.145888599869605,
+      "rmse": 8.453712483056105,
+      "wape": 62.82530781337412,
+      "smape": 88.40893010533344,
+      "bias": 18.60435914772898
+    },
+    "2024-10-03": {
+      "role": "test",
+      "mae": 3.3063229744868954,
+      "rmse": 6.185323140606823,
+      "wape": 51.202019105905464,
+      "smape": 79.36398567655397,
+      "bias": -1.9286154247299123
+    }
+  },
+  "intervals": {
+    "daily": {
+      "1-7": {
+        "lo95": -1.0,
+        "lo80": -1.0,
+        "hi80": 1.2651859849712765,
+        "hi95": 2.9879380424780573
+      },
+      "8-14": {
+        "lo95": -1.0,
+        "lo80": -1.0,
+        "hi80": 1.2874753164500958,
+        "hi95": 2.7409558438260397
+      },
+      "15-30": {
+        "lo95": -1.0,
+        "lo80": -1.0,
+        "hi80": 1.307660738687513,
+        "hi95": 3.480942210722421
+      },
+      "31-60": {
+        "lo95": -1.0,
+        "lo80": -1.0,
+        "hi80": 1.2329318323110365,
+        "hi95": 2.6915043786674016
+      },
+      "61-90": {
+        "lo95": -1.0,
+        "lo80": -1.0,
+        "hi80": 1.136081313253505,
+        "hi95": 2.740613340477816
+      }
+    },
+    "totals": {
+      "7": {
+        "lo95": -0.5786241145990455,
+        "lo80": -0.43523178520903966,
+        "hi80": 0.8806410883807796,
+        "hi95": 1.3583637891496942
+      },
+      "14": {
+        "lo95": -0.5484869488729875,
+        "lo80": -0.4240792948754456,
+        "hi80": 0.7186796929849613,
+        "hi95": 1.2255193352733011
+      },
+      "30": {
+        "lo95": -0.42058196447412993,
+        "lo80": -0.34085120121078943,
+        "hi80": 0.5749612519917479,
+        "hi95": 0.8427393477690373
+      },
+      "60": {
+        "lo95": -0.3682987098783952,
+        "lo80": -0.2567156274747102,
+        "hi80": 0.4450435396999261,
+        "hi95": 0.5838651504690678
+      },
+      "90": {
+        "lo95": -0.3188176194872057,
+        "lo80": -0.22416865302928554,
+        "hi80": 0.395147913278021,
+        "hi95": 0.5363083401142715
+      }
+    },
+    "method": "Empirical quantiles of relative holdout error (actual - forecast) / forecast"
+  },
+  "interval_coverage": {
+    "coverage80": 89.97685185185185,
+    "coverage95": 97.45370370370371,
+    "oos_coverage80": 91.71296296296296,
+    "oos_coverage95": 97.12962962962963
+  },
+  "training": {
+    "records": 13152,
+    "series": 12,
+    "stores": 2,
+    "items": 6,
+    "train_start": "2022-01-01",
+    "train_end": "2024-12-31",
+    "has_known_covariate": true,
+    "has_categories": true
+  },
+  "dataset": {
+    "name": "Synthetic urban inventory (seed 123)",
+    "key": "urban-s123-20261207-135234",
+    "synthetic": true,
+    "kind": "synthetic_urban",
+    "source": "Generated by forecasting.datasets (urban-1.0)",
+    "retrieved_from": "data/synthetic/urban-s123-20261207-135234",
+    "sha256": "93d04c2f5ce4a7cb95058c44aad79c36b07f3d09b007b28f48769745a1d5d450",
+    "benchmark": "synthetic",
+    "profile": {
+      "records": 13152,
+      "date_start": "2022-01-01",
+      "date_end": "2024-12-31",
+      "days": 1096,
+      "stores": 2,
+      "items": 6,
+      "series": 12,
+      "columns": [
+        "date",
+        "store",
+        "item",
+        "sales"
+      ],
+      "total_units": 97415,
+      "daily_sales_mean": 7.406858272506082,
+      "daily_sales_std": 11.70585916222567,
+      "daily_sales_min": 0.0,
+      "daily_sales_max": 239.0,
+      "yearly_units": {
+        "2022": 33451,
+        "2023": 31787,
+        "2024": 32177
+      },
+      "monthly_points": 36,
+      "cleaning": {
+        "input_rows": 13152,
+        "missing_values_dropped": 0,
+        "duplicate_rows_merged": 0,
+        "negative_sales_clipped": 0,
+        "zero_sales_rows": 2876,
+        "missing_dates_filled": 0,
+        "series": 12,
+        "date_start": "2022-01-01",
+        "date_end": "2024-12-31",
+        "outliers_flagged": 211,
+        "outlier_rule": "value > Q3 + 3*IQR of the series (flagged, not removed)",
+        "output_rows": 13152
+      }
+    }
+  },
+  "environment": {
+    "python": "3.14.8",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "sklearn": "1.9.1",
+    "xgboost": "3.4.1",
+    "lightgbm": "4.7.0",
+    "catboost": "1.2.10",
+    "statsmodels": "0.15.0"
+  },
+  "production_rank": 1,
+  "production_selected": true,
+  "title": "Super Model",
+  "summary": "Stacking ensemble that learns how to combine the three specialists.",
+  "selected_candidate": "elasticnet",
+  "algorithm": "Stacking ensemble (ElasticNet (non-negative))",
+  "description": "ElasticNet with non-negative weights on the engine forecasts and horizon interactions; penalty and L1 ratio chosen by time-ordered cross-validation.",
+  "params": {
+    "weights": {
+      "seasonal": {
+        "base": 0.9110194639671311,
+        "per_90_days": 0.0
+      },
+      "trend": {
+        "base": 0.0,
+        "per_90_days": 0.0
+      },
+      "product": {
+        "base": 0.0,
+        "per_90_days": 0.0
+      }
+    }
+  },
+  "weights": {
+    "seasonal": {
+      "base": 0.9110194639671311,
+      "per_90_days": 0.0
+    },
+    "trend": {
+      "base": 0.0,
+      "per_90_days": 0.0
+    },
+    "product": {
+      "base": 0.0,
+      "per_90_days": 0.0
+    }
+  },
+  "components": {
+    "seasonal": "seasonal-20261207-135234",
+    "trend": "trend-20261207-135234",
+    "product": "product-20261207-135234"
+  },
+  "comparison": {
+    "ridge": {
+      "algorithm": "Ridge regression",
+      "overall": {
+        "mae": 4.687576671539993,
+        "rmse": 9.400237049612251,
+        "wape": 58.78180325414448,
+        "smape": 88.44824354379453,
+        "bias": -7.993598193424968
+      },
+      "test": {
+        "mae": 3.8293639761459493,
+        "rmse": 7.418630151429545,
+        "wape": 58.658436908554364,
+        "smape": 85.05315725501826,
+        "bias": 14.123059336205248
+      },
+      "folds": [
+        {
+          "mae": 5.379012884689667,
+          "rmse": 10.315056774315416,
+          "wape": 65.17821065258431,
+          "smape": 93.63761273693156,
+          "bias": -6.553279945094212
+        },
+        {
+          "mae": 3.996140458390319,
+          "rmse": 8.386209925851805,
+          "wape": 51.92290297234774,
+          "smape": 83.2588743506575,
+          "bias": -9.538058798257985
+        }
+      ],
+      "by_horizon": {},
+      "fold_dates": [
+        "2024-01-07",
+        "2024-04-06"
+      ],
+      "description": "Ridge regression on the three engine forecasts and their horizon interactions, no intercept; the penalty is chosen by efficient leave-one-out cross-validation."
+    },
+    "elasticnet": {
+      "algorithm": "ElasticNet (non-negative)",
+      "overall": {
+        "mae": 4.658174706514233,
+        "rmse": 9.470536920646898,
+        "wape": 58.41310517312477,
+        "smape": 88.63614383223265,
+        "bias": -12.664082305468254
+      },
+      "test": {
+        "mae": 3.72610578717825,
+        "rmse": 7.406871036406159,
+        "wape": 57.076721511275935,
+        "smape": 83.88645789094372,
+        "bias": 8.449266270037446
+      },
+      "folds": [
+        {
+          "mae": 5.293945268651531,
+          "rmse": 10.299897062938268,
+          "wape": 64.14743509641707,
+          "smape": 94.21495455085086,
+          "bias": -13.593163164539202
+        },
+        {
+          "mae": 4.022404144376934,
+          "rmse": 8.561206668662292,
+          "wape": 52.26415394522484,
+          "smape": 83.05733311361445,
+          "bias": -11.667824160990465
+        }
+      ],
+      "by_horizon": {},
+      "fold_dates": [
+        "2024-01-07",
+        "2024-04-06"
+      ],
+      "description": "ElasticNet with non-negative weights on the engine forecasts and horizon interactions; penalty and L1 ratio chosen by time-ordered cross-validation."
+    },
+    "weighted_average": {
+      "algorithm": "Weighted average (inverse WAPE)",
+      "overall": {
+        "mae": 5.049364674851861,
+        "rmse": 9.772834411056776,
+        "wape": 63.318593310188795,
+        "smape": 89.29345860095938,
+        "bias": -0.2161633900748433
+      },
+      "test": {
+        "mae": 3.999430958120955,
+        "rmse": 7.554545785856536,
+        "wape": 61.26353357592556,
+        "smape": 84.4043208634319,
+        "bias": 10.471383278903602
+      },
+      "folds": [
+        {
+          "mae": 5.734247848204008,
+          "rmse": 10.479192237820786,
+          "wape": 69.48263969550464,
+          "smape": 94.1755038155643,
+          "bias": 3.2379111343847002
+        },
+        {
+          "mae": 4.364481501499713,
+          "rmse": 9.011277095654505,
+          "wape": 56.708854928052105,
+          "smape": 84.4114133863545,
+          "bias": -3.91998512208975
+        }
+      ],
+      "by_horizon": {},
+      "fold_dates": [
+        "2024-01-07",
+        "2024-04-06"
+      ],
+      "description": "Each engine weighted by the inverse of its WAPE on the meta-training forecasts."
+    }
+  },
+  "feature_importance": {},
+  "verdict": {
+    "best_individual_on_test": "seasonal",
+    "super_test_wape": 57.076721511275935,
+    "best_individual_test_wape": 57.394086527781134,
+    "improvement_points": 0.31736501650519955,
+    "super_is_better": true,
+    "statement": "The Super Model's test WAPE (57.08%) is 0.32 points lower than the best individual model (seasonal, 57.39%)."
+  },
+  "leakage_guard": "Meta-learner rows are out-of-fold engine forecasts whose windows ended before the origin being predicted."
+}

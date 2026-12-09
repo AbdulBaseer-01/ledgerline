@@ -1,0 +1,517 @@
+{
+  "version": "super-20261207-103611",
+  "suite": "suite-20261207-103611",
+  "engine": "super",
+  "benchmark": "public",
+  "model_name": "Super Model 20261207-103611",
+  "trained_at": "2026-12-07T11:03:23.283118+00:00",
+  "horizon_days": 90,
+  "supported_horizons": [
+    7,
+    14,
+    30,
+    60,
+    90
+  ],
+  "duration_seconds": 1901.4,
+  "validation": {
+    "scheme": "6 rolling origins, 90 days each: meta-train 2, validation 2, test 2. Each origin's model is trained only on days before it. The meta-learner for an origin is fitted on the engines' out-of-fold forecasts from earlier origins only; the deployed meta-learner is refitted on all of them.",
+    "folds": [
+      {
+        "origin": "2016-07-10",
+        "role": "meta",
+        "train_end": "2016-07-09",
+        "test_start": "2016-07-10",
+        "test_end": "2016-10-07"
+      },
+      {
+        "origin": "2016-10-08",
+        "role": "meta",
+        "train_end": "2016-10-07",
+        "test_start": "2016-10-08",
+        "test_end": "2017-01-05"
+      },
+      {
+        "origin": "2017-01-06",
+        "role": "validation",
+        "train_end": "2017-01-05",
+        "test_start": "2017-01-06",
+        "test_end": "2017-04-05"
+      },
+      {
+        "origin": "2017-04-06",
+        "role": "validation",
+        "train_end": "2017-04-05",
+        "test_start": "2017-04-06",
+        "test_end": "2017-07-04"
+      },
+      {
+        "origin": "2017-07-05",
+        "role": "test",
+        "train_end": "2017-07-04",
+        "test_start": "2017-07-05",
+        "test_end": "2017-10-02"
+      },
+      {
+        "origin": "2017-10-03",
+        "role": "test",
+        "train_end": "2017-10-02",
+        "test_start": "2017-10-03",
+        "test_end": "2017-12-31"
+      }
+    ],
+    "start": "2017-01-06",
+    "end": "2017-07-04",
+    "test_start": "2017-07-05",
+    "test_end": "2017-12-31"
+  },
+  "metrics": {
+    "mae": 6.254416179328675,
+    "rmse": 8.10442642019019,
+    "wape": 10.24160501430776,
+    "smape": 11.841930645563838,
+    "bias": 0.8633104617183334
+  },
+  "validation_metrics": {
+    "mae": 5.978261337694661,
+    "rmse": 7.757927452914668,
+    "wape": 10.465695920119344,
+    "smape": 12.214246602814582,
+    "bias": 1.1252054891319692
+  },
+  "test_metrics": {
+    "mae": 6.254416179328675,
+    "rmse": 8.10442642019019,
+    "wape": 10.24160501430776,
+    "smape": 11.841930645563838,
+    "bias": 0.8633104617183334
+  },
+  "metrics_by_horizon": {
+    "d1-7": {
+      "mae": 6.463282056603709,
+      "rmse": 8.304029147355202,
+      "wape": 9.744550689488458,
+      "smape": 11.27126746780706,
+      "bias": 1.113263231789292
+    },
+    "d8-14": {
+      "mae": 6.48997443687705,
+      "rmse": 8.344085143891835,
+      "wape": 9.759234265109226,
+      "smape": 11.274357861523102,
+      "bias": 0.7647761627243884
+    },
+    "d15-30": {
+      "mae": 6.3883314802607645,
+      "rmse": 8.278123088727856,
+      "wape": 9.764666223158759,
+      "smape": 11.217409842656673,
+      "bias": 0.8180401326403671
+    },
+    "d31-60": {
+      "mae": 6.409264561432391,
+      "rmse": 8.309348936817173,
+      "wape": 9.997667299091512,
+      "smape": 11.396489751146131,
+      "bias": -0.012335496082238473
+    },
+    "d61-90": {
+      "mae": 5.924447338602388,
+      "rmse": 7.688726254885165,
+      "wape": 11.13343770350231,
+      "smape": 12.886037692618125,
+      "bias": 1.9039514858634303
+    }
+  },
+  "metrics_by_window": {
+    "7": {
+      "mae": 6.463282056603709,
+      "rmse": 8.304029147355202,
+      "wape": 9.744550689488458,
+      "smape": 11.27126746780706,
+      "bias": 1.113263231789292,
+      "total_wape": 3.982157006287333
+    },
+    "14": {
+      "mae": 6.47662824674038,
+      "rmse": 8.324081239651653,
+      "wape": 9.751902078989941,
+      "smape": 11.272812664665082,
+      "bias": 0.9387918191653111,
+      "total_wape": 3.069786348384089
+    },
+    "30": {
+      "mae": 6.4295366379512515,
+      "rmse": 8.29960189554205,
+      "wape": 9.758661835647917,
+      "smape": 11.243264492927265,
+      "bias": 0.8748429945396068,
+      "total_wape": 2.2379591747863836
+    },
+    "60": {
+      "mae": 6.419400599691821,
+      "rmse": 8.304476846203794,
+      "wape": 9.876530203323954,
+      "smape": 11.319877122036697,
+      "bias": 0.4373204416228811,
+      "total_wape": 1.5672555396014465
+    },
+    "90": {
+      "mae": 6.254416179328675,
+      "rmse": 8.10442642019019,
+      "wape": 10.24160501430776,
+      "smape": 11.841930645563838,
+      "bias": 0.8633104617183334,
+      "total_wape": 1.560295129409348
+    }
+  },
+  "folds_metrics": {
+    "2017-01-06": {
+      "role": "validation",
+      "mae": 5.476337220317513,
+      "rmse": 7.086268003657317,
+      "wape": 11.636194870619548,
+      "smape": 13.41559361871536,
+      "bias": 2.7078454623656243
+    },
+    "2017-04-06": {
+      "role": "validation",
+      "mae": 6.48018545507181,
+      "rmse": 8.375898907563098,
+      "wape": 9.645726363543883,
+      "smape": 11.0128995869138,
+      "bias": 0.016518807681780472
+    },
+    "2017-07-05": {
+      "role": "test",
+      "mae": 6.4513680653232734,
+      "rmse": 8.341940592383647,
+      "wape": 9.55671710181127,
+      "smape": 10.978549906049711,
+      "bias": 0.6027815656234722
+    },
+    "2017-10-03": {
+      "role": "test",
+      "mae": 6.057464293334079,
+      "rmse": 7.859738058847479,
+      "wape": 11.087898441635772,
+      "smape": 12.70531138507797,
+      "bias": 1.185237434542858
+    }
+  },
+  "intervals": {
+    "daily": {
+      "1-7": {
+        "lo95": -0.30834781766248115,
+        "lo80": -0.19371714306698265,
+        "hi80": 0.18115941879653857,
+        "hi95": 0.3172820861384966
+      },
+      "8-14": {
+        "lo95": -0.30623894831692605,
+        "lo80": -0.19358939504241013,
+        "hi80": 0.17891619756331906,
+        "hi95": 0.3108476864470426
+      },
+      "15-30": {
+        "lo95": -0.3078501191371411,
+        "lo80": -0.1949513560114928,
+        "hi80": 0.17258508205087278,
+        "hi95": 0.2974828187762803
+      },
+      "31-60": {
+        "lo95": -0.30452707698566694,
+        "lo80": -0.1896366859711604,
+        "hi80": 0.1767936322242179,
+        "hi95": 0.3066675940290825
+      },
+      "61-90": {
+        "lo95": -0.32088985009673804,
+        "lo80": -0.20665131651572963,
+        "hi80": 0.16958114123697862,
+        "hi95": 0.2934593412154274
+      }
+    },
+    "totals": {
+      "7": {
+        "lo95": -0.13085110946044623,
+        "lo80": -0.08173824628112195,
+        "hi80": 0.07068581760368467,
+        "hi95": 0.12720410968591805
+      },
+      "14": {
+        "lo95": -0.093494594345959,
+        "lo80": -0.06364678283425036,
+        "hi80": 0.04577634710812729,
+        "hi95": 0.07896011269704765
+      },
+      "30": {
+        "lo95": -0.0743071778001189,
+        "lo80": -0.04914502410442176,
+        "hi80": 0.028062954266834663,
+        "hi95": 0.051401089053589366
+      },
+      "60": {
+        "lo95": -0.059432053693581295,
+        "lo80": -0.039911559412233885,
+        "hi80": 0.020771823182644467,
+        "hi95": 0.036958956278817116
+      },
+      "90": {
+        "lo95": -0.05640557627053383,
+        "lo80": -0.039752454907735976,
+        "hi80": 0.015046835436669296,
+        "hi95": 0.0298878968531051
+      }
+    },
+    "method": "Empirical quantiles of relative holdout error (actual - forecast) / forecast"
+  },
+  "interval_coverage": {
+    "coverage80": 80.0,
+    "coverage95": 95.0,
+    "oos_coverage80": 80.62333333333333,
+    "oos_coverage95": 95.27888888888889
+  },
+  "training": {
+    "records": 913000,
+    "series": 500,
+    "stores": 10,
+    "items": 50,
+    "train_start": "2013-01-01",
+    "train_end": "2017-12-31",
+    "has_known_covariate": false,
+    "has_categories": false
+  },
+  "dataset": {
+    "name": "Store Item Demand Forecasting Challenge (train.csv)",
+    "source": "Kaggle competition 'demand-forecasting-kernels-only' (https://www.kaggle.com/competitions/demand-forecasting-kernels-only)",
+    "retrieved_from": "Public mirror of the competition train.csv on Hugging Face (datasets/ibnummuhammad/coal-price-data, demand-forecasting-kernels-only/train.csv)",
+    "file": "data\\raw\\train.csv",
+    "sha256": "038f25690a65149c94f86ddd3deceda20c037a5cfd754cafdfc539a72992f2ed",
+    "benchmark": "public",
+    "profile": {
+      "records": 913000,
+      "date_start": "2013-01-01",
+      "date_end": "2017-12-31",
+      "days": 1826,
+      "stores": 10,
+      "items": 50,
+      "series": 500,
+      "columns": [
+        "date",
+        "store",
+        "item",
+        "sales"
+      ],
+      "total_units": 47704512,
+      "daily_sales_mean": 52.250286966046005,
+      "daily_sales_std": 28.801143603517097,
+      "daily_sales_min": 0.0,
+      "daily_sales_max": 231.0,
+      "yearly_units": {
+        "2013": 7941243,
+        "2014": 9135482,
+        "2015": 9536887,
+        "2016": 10357160,
+        "2017": 10733740
+      },
+      "monthly_points": 60,
+      "cleaning": {
+        "input_rows": 913000,
+        "missing_values_dropped": 0,
+        "duplicate_rows_merged": 0,
+        "negative_sales_clipped": 0,
+        "zero_sales_rows": 1,
+        "missing_dates_filled": 0,
+        "series": 500,
+        "date_start": "2013-01-01",
+        "date_end": "2017-12-31",
+        "outliers_flagged": 3,
+        "outlier_rule": "value > Q3 + 3*IQR of the series (flagged, not removed)",
+        "output_rows": 913000
+      }
+    }
+  },
+  "environment": {
+    "python": "3.14.8",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "sklearn": "1.9.1",
+    "xgboost": "3.4.1",
+    "lightgbm": "4.7.0",
+    "catboost": "1.2.10",
+    "statsmodels": "0.15.0"
+  },
+  "production_rank": 1,
+  "production_selected": true,
+  "title": "Super Model",
+  "summary": "Stacking ensemble that learns how to combine the three specialists.",
+  "selected_candidate": "weighted_average",
+  "algorithm": "Stacking ensemble (Weighted average (inverse WAPE))",
+  "description": "Each engine weighted by the inverse of its WAPE on the meta-training forecasts.",
+  "params": {
+    "weights": {
+      "seasonal": {
+        "base": 0.34363241418082635,
+        "per_90_days": 0.0
+      },
+      "trend": {
+        "base": 0.31255208936535855,
+        "per_90_days": 0.0
+      },
+      "product": {
+        "base": 0.3438154964538151,
+        "per_90_days": 0.0
+      }
+    }
+  },
+  "weights": {
+    "seasonal": {
+      "base": 0.34363241418082635,
+      "per_90_days": 0.0
+    },
+    "trend": {
+      "base": 0.31255208936535855,
+      "per_90_days": 0.0
+    },
+    "product": {
+      "base": 0.3438154964538151,
+      "per_90_days": 0.0
+    }
+  },
+  "components": {
+    "seasonal": "seasonal-20261207-103611",
+    "trend": "trend-20261207-103611",
+    "product": "product-20261207-103611"
+  },
+  "comparison": {
+    "ridge": {
+      "algorithm": "Ridge regression",
+      "overall": {
+        "mae": 6.07128307527451,
+        "rmse": 7.926117401988118,
+        "wape": 10.628542133170187,
+        "smape": 12.323286622504916,
+        "bias": -0.018205796978839086
+      },
+      "test": {
+        "mae": 6.1396669586292925,
+        "rmse": 7.961821996875096,
+        "wape": 10.053703192553893,
+        "smape": 11.646597927356558,
+        "bias": 0.22652776809319594
+      },
+      "folds": [
+        {
+          "mae": 5.5174756361958295,
+          "rmse": 7.160158565014533,
+          "wape": 11.723606329149293,
+          "smape": 13.458127988631102,
+          "bias": 2.6464423407282345
+        },
+        {
+          "mae": 6.62509051435319,
+          "rmse": 8.624314666339973,
+          "wape": 9.861416880460705,
+          "smape": 11.188445256378733,
+          "bias": -1.884871590204526
+        }
+      ],
+      "by_horizon": {},
+      "fold_dates": [
+        "2017-01-06",
+        "2017-04-06"
+      ],
+      "description": "Ridge regression on the three engine forecasts and their horizon interactions, no intercept; the penalty is chosen by efficient leave-one-out cross-validation."
+    },
+    "elasticnet": {
+      "algorithm": "ElasticNet (non-negative)",
+      "overall": {
+        "mae": 6.025992443301344,
+        "rmse": 7.858330957984069,
+        "wape": 10.549255204164172,
+        "smape": 12.255160085036312,
+        "bias": -0.2602261421685669
+      },
+      "test": {
+        "mae": 6.158453878378011,
+        "rmse": 7.984969548575321,
+        "wape": 10.084466769198793,
+        "smape": 11.677877729575826,
+        "bias": 0.11516124240818665
+      },
+      "folds": [
+        {
+          "mae": 5.44408597623104,
+          "rmse": 7.052741872353338,
+          "wape": 11.567666994064066,
+          "smape": 13.341062697448546,
+          "bias": 2.2710945807980476
+        },
+        {
+          "mae": 6.607898910371646,
+          "rmse": 8.588688082144769,
+          "wape": 9.835827256690509,
+          "smape": 11.169257472624079,
+          "bias": -2.0334920898861752
+        }
+      ],
+      "by_horizon": {},
+      "fold_dates": [
+        "2017-01-06",
+        "2017-04-06"
+      ],
+      "description": "ElasticNet with non-negative weights on the engine forecasts and horizon interactions; penalty and L1 ratio chosen by time-ordered cross-validation."
+    },
+    "weighted_average": {
+      "algorithm": "Weighted average (inverse WAPE)",
+      "overall": {
+        "mae": 5.978261337694661,
+        "rmse": 7.757927452914668,
+        "wape": 10.465695920119344,
+        "smape": 12.214246602814582,
+        "bias": 1.1252054891319692
+      },
+      "test": {
+        "mae": 6.254416179328675,
+        "rmse": 8.10442642019019,
+        "wape": 10.24160501430776,
+        "smape": 11.841930645563838,
+        "bias": 0.8633104617183334
+      },
+      "folds": [
+        {
+          "mae": 5.476337220317513,
+          "rmse": 7.086268003657317,
+          "wape": 11.636194870619548,
+          "smape": 13.41559361871536,
+          "bias": 2.7078454623656243
+        },
+        {
+          "mae": 6.48018545507181,
+          "rmse": 8.375898907563098,
+          "wape": 9.645726363543883,
+          "smape": 11.0128995869138,
+          "bias": 0.016518807681780472
+        }
+      ],
+      "by_horizon": {},
+      "fold_dates": [
+        "2017-01-06",
+        "2017-04-06"
+      ],
+      "description": "Each engine weighted by the inverse of its WAPE on the meta-training forecasts."
+    }
+  },
+  "feature_importance": {},
+  "verdict": {
+    "best_individual_on_test": "baseline",
+    "super_test_wape": 10.24160501430776,
+    "best_individual_test_wape": 9.990428829974352,
+    "improvement_points": -0.25117618433340816,
+    "super_is_better": false,
+    "statement": "The Super Model's test WAPE (10.24%) is 0.25 points higher than the best individual model (baseline, 9.99%)."
+  },
+  "leakage_guard": "Meta-learner rows are out-of-fold engine forecasts whose windows ended before the origin being predicted."
+}

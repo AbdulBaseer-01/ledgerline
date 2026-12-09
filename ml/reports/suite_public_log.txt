@@ -1,0 +1,117 @@
+C:\Users\abdul\ims\backend\.venv\Lib\site-packages\statsmodels\tsa\statespace\mlemodel.py:679: EstimationWarning: Non-stationary starting autoregressive parameters found. Using zeros as starting parameters.
+  start_params = self.start_params
+C:\Users\abdul\ims\backend\.venv\Lib\site-packages\statsmodels\tsa\statespace\mlemodel.py:679: EstimationWarning: Non-invertible starting MA parameters found. Using zeros as starting parameters.
+  start_params = self.start_params
+C:\Users\abdul\ims\backend\.venv\Lib\site-packages\statsmodels\tsa\statespace\mlemodel.py:679: EstimationWarning: Non-stationary starting autoregressive parameters found. Using zeros as starting parameters.
+  start_params = self.start_params
+C:\Users\abdul\ims\backend\.venv\Lib\site-packages\statsmodels\tsa\statespace\mlemodel.py:679: EstimationWarning: Non-invertible starting MA parameters found. Using zeros as starting parameters.
+  start_params = self.start_params
+C:\Users\abdul\ims\backend\.venv\Lib\site-packages\statsmodels\tsa\statespace\mlemodel.py:737: ConvergenceWarning: Maximum Likelihood optimization failed to converge. Check mle_retvals
+  mlefit = super().fit(
+C:\Users\abdul\ims\backend\.venv\Lib\site-packages\statsmodels\tsa\statespace\mlemodel.py:737: ConvergenceWarning: Maximum Likelihood optimization failed to converge. Check mle_retvals
+  mlefit = super().fit(
+C:\Users\abdul\ims\backend\.venv\Lib\site-packages\statsmodels\tsa\statespace\mlemodel.py:737: ConvergenceWarning: Maximum Likelihood optimization failed to converge. Check mle_retvals
+  mlefit = super().fit(
+C:\Users\abdul\ims\backend\.venv\Lib\site-packages\statsmodels\tsa\statespace\mlemodel.py:737: ConvergenceWarning: Maximum Likelihood optimization failed to converge. Check mle_retvals
+  mlefit = super().fit(
+C:\Users\abdul\ims\backend\.venv\Lib\site-packages\statsmodels\tsa\statespace\mlemodel.py:737: ConvergenceWarning: Maximum Likelihood optimization failed to converge. Check mle_retvals
+  mlefit = super().fit(
+C:\Users\abdul\ims\backend\.venv\Lib\site-packages\statsmodels\tsa\statespace\mlemodel.py:737: ConvergenceWarning: Maximum Likelihood optimization failed to converge. Check mle_retvals
+  mlefit = super().fit(
+C:\Users\abdul\ims\backend\.venv\Lib\site-packages\statsmodels\tsa\statespace\mlemodel.py:737: ConvergenceWarning: Maximum Likelihood optimization failed to converge. Check mle_retvals
+  mlefit = super().fit(
+C:\Users\abdul\ims\backend\.venv\Lib\site-packages\statsmodels\tsa\statespace\mlemodel.py:737: ConvergenceWarning: Maximum Likelihood optimization failed to converge. Check mle_retvals
+  mlefit = super().fit(
+C:\Users\abdul\ims\backend\.venv\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\abdul\ims\backend\.venv\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[suite-20261207-103611] preparing 913,000 rows (public benchmark)
+  origin 2016-07-10 (meta): train <= 2016-07-09, forecast 2016-07-10 .. 2016-10-07
+  origin 2016-10-08 (meta): train <= 2016-10-07, forecast 2016-10-08 .. 2017-01-05
+  origin 2017-01-06 (validation): train <= 2017-01-05, forecast 2017-01-06 .. 2017-04-05
+  origin 2017-04-06 (validation): train <= 2017-04-05, forecast 2017-04-06 .. 2017-07-04
+  origin 2017-07-05 (test): train <= 2017-07-04, forecast 2017-07-05 .. 2017-10-02
+  origin 2017-10-03 (test): train <= 2017-10-02, forecast 2017-10-03 .. 2017-12-31
+  engine seasonal: comparing sarimax, ets, xgboost_calendar
+    seasonal/sarimax: 50 product models on 730 days (0 failed to fit), 37s
+    seasonal/sarimax: 50 product models on 730 days (0 failed to fit), 28s
+    -> sarimax: validation WAPE 11.49%
+    seasonal/ets: 50 product models, 4s
+    seasonal/ets: 50 product models, 4s
+    -> ets: validation WAPE 11.10%
+    seasonal/xgboost_calendar: 472,000 rows, 20 features, 480 rounds, 15s
+    seasonal/xgboost_calendar: 509,500 rows, 20 features, 435 rounds, 16s
+    -> xgboost_calendar: validation WAPE 10.47%
+  engine seasonal: selected xgboost_calendar
+  engine trend: comparing lightgbm, xgboost, random_forest
+    trend/lightgbm: 472,000 rows, 23 features, 399 rounds, 12s
+    trend/lightgbm: 509,500 rows, 23 features, 372 rounds, 12s
+    -> lightgbm: validation WAPE 10.99%
+    trend/xgboost: 472,000 rows, 23 features, 746 rounds, 32s
+    trend/xgboost: 509,500 rows, 23 features, 265 rounds, 12s
+    -> xgboost: validation WAPE 10.93%
+    trend/random_forest: 472,000 rows, 23 features, 120 rounds, 37s
+    trend/random_forest: 509,500 rows, 23 features, 120 rounds, 55s
+    -> random_forest: validation WAPE 11.00%
+  engine trend: selected xgboost
+  engine product: comparing catboost, random_forest, gradient_boosting
+    product/catboost: 472,000 rows, 17 features, 501 rounds, 95s
+    product/catboost: 509,500 rows, 17 features, 1022 rounds, 193s
+    -> catboost: validation WAPE 10.73%
+    product/random_forest: 472,000 rows, 17 features, 120 rounds, 20s
+    product/random_forest: 509,500 rows, 17 features, 120 rounds, 28s
+    -> random_forest: validation WAPE 10.79%
+    product/gradient_boosting: 472,000 rows, 17 features, 210 rounds, 35s
+    product/gradient_boosting: 509,500 rows, 17 features, 300 rounds, 34s
+    -> gradient_boosting: validation WAPE 10.82%
+  engine product: selected catboost
+    seasonal/xgboost_calendar: 395,000 rows, 20 features, 234 rounds, 8s
+    seasonal/xgboost_calendar: 432,000 rows, 20 features, 361 rounds, 14s
+    seasonal/xgboost_calendar: 548,500 rows, 20 features, 251 rounds, 17s
+    seasonal/xgboost_calendar: 585,500 rows, 20 features, 503 rounds, 29s
+    trend/xgboost: 395,000 rows, 23 features, 134 rounds, 8s
+    trend/xgboost: 432,000 rows, 23 features, 222 rounds, 10s
+    trend/xgboost: 548,500 rows, 23 features, 132 rounds, 9s
+    trend/xgboost: 585,500 rows, 23 features, 528 rounds, 22s
+    product/catboost: 395,000 rows, 17 features, 761 rounds, 126s
+    product/catboost: 432,000 rows, 17 features, 286 rounds, 70s
+    product/catboost: 548,500 rows, 17 features, 862 rounds, 199s
+    product/catboost: 585,500 rows, 17 features, 971 rounds, 270s
+  baseline feature matrix 715,500 x 37 in 1s
+  xgboost fit on 507,500 rows in 37s, best iteration 193
+  xgboost fit on 552,500 rows in 43s, best iteration 229
+  xgboost fit on 597,500 rows in 33s, best iteration 169
+  xgboost fit on 642,500 rows in 25s, best iteration 228
+  super/ridge: validation WAPE 10.63%, test WAPE 10.05%
+  super/elasticnet: validation WAPE 10.55%, test WAPE 10.08%
+  super/weighted_average: validation WAPE 10.47%, test WAPE 10.24%
+  super: selected meta-learner weighted_average
+  production choice by validation WAPE: super; The Super Model's test WAPE (10.24%) is 0.25 points higher than the best individual model (baseline, 9.99%).
+    seasonal/xgboost_calendar: 624,000 rows, 20 features, 396 rounds, 31s
+    trend/xgboost: 624,000 rows, 23 features, 355 rounds, 33s
+    product/catboost: 624,000 rows, 17 features, 771 rounds, 205s
+  saved seasonal-20261207-103611
+  saved trend-20261207-103611
+  saved product-20261207-103611
+  saved super-20261207-103611
+[suite-20261207-103611] done in 1902s -> ml\artifacts\suite-20261207-103611
+{
+  "suite": "suite-20261207-103611",
+  "production": "super",
+  "verdict": {
+    "best_individual_on_test": "baseline",
+    "super_test_wape": 10.24160501430776,
+    "best_individual_test_wape": 9.990428829974352,
+    "improvement_points": -0.25117618433340816,
+    "super_is_better": false,
+    "statement": "The Super Model's test WAPE (10.24%) is 0.25 points higher than the best individual model (baseline, 9.99%)."
+  },
+  "test_wape": {
+    "baseline": 9.99,
+    "seasonal": 10.2,
+    "trend": 11.58,
+    "product": 10.08,
+    "super": 10.24
+  }
+}

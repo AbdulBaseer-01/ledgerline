@@ -1,0 +1,102 @@
+[benchmark urban-s7] 120 series, 2022-01-01 .. 2024-12-31, 2 outer test windows
+  81 forecasts needed, 81 not cached yet
+    [1/81] 2023-10-01 product/catboost: 5s (elapsed 0 min)
+    [2/81] 2023-10-01 product/gradient_boosting: 10s (elapsed 0 min)
+    [3/81] 2023-10-01 product/random_forest: 1s (elapsed 0 min)
+    [4/81] 2023-10-01 seasonal/ets: 4s (elapsed 0 min)
+C:\Users\abdul\ims\backend\.venv\Lib\site-packages\statsmodels\tsa\statespace\mlemodel.py:737: ConvergenceWarning: Maximum Likelihood optimization failed to converge. Check mle_retvals
+  mlefit = super().fit(
+C:\Users\abdul\ims\backend\.venv\Lib\site-packages\statsmodels\tsa\statespace\mlemodel.py:737: ConvergenceWarning: Maximum Likelihood optimization failed to converge. Check mle_retvals
+  mlefit = super().fit(
+C:\Users\abdul\ims\backend\.venv\Lib\site-packages\statsmodels\tsa\statespace\mlemodel.py:737: ConvergenceWarning: Maximum Likelihood optimization failed to converge. Check mle_retvals
+  mlefit = super().fit(
+C:\Users\abdul\ims\backend\.venv\Lib\site-packages\statsmodels\tsa\statespace\mlemodel.py:737: ConvergenceWarning: Maximum Likelihood optimization failed to converge. Check mle_retvals
+  mlefit = super().fit(
+C:\Users\abdul\ims\backend\.venv\Lib\site-packages\statsmodels\tsa\statespace\mlemodel.py:737: ConvergenceWarning: Maximum Likelihood optimization failed to converge. Check mle_retvals
+  mlefit = super().fit(
+C:\Users\abdul\ims\backend\.venv\Lib\site-packages\statsmodels\tsa\statespace\mlemodel.py:737: ConvergenceWarning: Maximum Likelihood optimization failed to converge. Check mle_retvals
+  mlefit = super().fit(
+C:\Users\abdul\ims\backend\.venv\Lib\site-packages\statsmodels\tsa\statespace\mlemodel.py:737: ConvergenceWarning: Maximum Likelihood optimization failed to converge. Check mle_retvals
+  mlefit = super().fit(
+C:\Users\abdul\ims\backend\.venv\Lib\site-packages\statsmodels\tsa\statespace\mlemodel.py:737: ConvergenceWarning: Maximum Likelihood optimization failed to converge. Check mle_retvals
+  mlefit = super().fit(
+    [5/81] 2023-10-01 seasonal/sarimax: 21s (elapsed 1 min)
+    [6/81] 2023-10-01 seasonal/xgboost_calendar: 0s (elapsed 1 min)
+    [7/81] 2023-10-01 trend/lightgbm: 0s (elapsed 1 min)
+    [8/81] 2023-10-01 trend/random_forest: 1s (elapsed 1 min)
+    [9/81] 2023-10-01 trend/xgboost: 1s (elapsed 1 min)
+    original-model feature matrix built in 0s
+    [10/81] 2024-01-01 baseline/xgboost_recursive: 2s (elapsed 1 min)
+    [11/81] 2024-01-01 moving_average/w14: 0s (elapsed 1 min)
+    [12/81] 2024-01-01 moving_average/w28: 0s (elapsed 1 min)
+    [13/81] 2024-01-01 moving_average/w56: 0s (elapsed 1 min)
+    [14/81] 2024-01-01 moving_average/w7: 0s (elapsed 1 min)
+    [15/81] 2024-01-01 moving_average/w91: 0s (elapsed 1 min)
+    [16/81] 2024-01-01 naive/last: 0s (elapsed 1 min)
+    [17/81] 2024-01-01 product/catboost: 13s (elapsed 1 min)
+    [18/81] 2024-01-01 product/gradient_boosting: 8s (elapsed 1 min)
+    [19/81] 2024-01-01 product/random_forest: 1s (elapsed 1 min)
+    [20/81] 2024-01-01 seasonal/ets: 3s (elapsed 1 min)
+    [21/81] 2024-01-01 seasonal/sarimax: 15s (elapsed 1 min)
+    [22/81] 2024-01-01 seasonal/xgboost_calendar: 1s (elapsed 1 min)
+    [23/81] 2024-01-01 seasonal_naive/m364: 0s (elapsed 1 min)
+    [24/81] 2024-01-01 seasonal_naive/m7: 0s (elapsed 1 min)
+    [25/81] 2024-01-01 trend/lightgbm: 1s (elapsed 1 min)
+    [26/81] 2024-01-01 trend/random_forest: 2s (elapsed 1 min)
+    [27/81] 2024-01-01 trend/xgboost: 1s (elapsed 2 min)
+    [28/81] 2024-04-01 baseline/xgboost_recursive: 1s (elapsed 2 min)
+    [29/81] 2024-04-01 moving_average/w14: 0s (elapsed 2 min)
+    [30/81] 2024-04-01 moving_average/w28: 0s (elapsed 2 min)
+    [31/81] 2024-04-01 moving_average/w56: 0s (elapsed 2 min)
+    [32/81] 2024-04-01 moving_average/w7: 0s (elapsed 2 min)
+    [33/81] 2024-04-01 moving_average/w91: 0s (elapsed 2 min)
+    [34/81] 2024-04-01 naive/last: 0s (elapsed 2 min)
+    [35/81] 2024-04-01 product/catboost: 5s (elapsed 2 min)
+    [36/81] 2024-04-01 product/gradient_boosting: 9s (elapsed 2 min)
+    [37/81] 2024-04-01 product/random_forest: 1s (elapsed 2 min)
+    [38/81] 2024-04-01 seasonal/ets: 3s (elapsed 2 min)
+    [39/81] 2024-04-01 seasonal/sarimax: 14s (elapsed 2 min)
+    [40/81] 2024-04-01 seasonal/xgboost_calendar: 1s (elapsed 2 min)
+    [41/81] 2024-04-01 seasonal_naive/m364: 0s (elapsed 2 min)
+    [42/81] 2024-04-01 seasonal_naive/m7: 0s (elapsed 2 min)
+    [43/81] 2024-04-01 trend/lightgbm: 1s (elapsed 2 min)
+    [44/81] 2024-04-01 trend/random_forest: 3s (elapsed 2 min)
+    [45/81] 2024-04-01 trend/xgboost: 1s (elapsed 2 min)
+    [46/81] 2024-07-01 baseline/xgboost_recursive: 2s (elapsed 2 min)
+    [47/81] 2024-07-01 moving_average/w14: 0s (elapsed 2 min)
+    [48/81] 2024-07-01 moving_average/w28: 0s (elapsed 2 min)
+    [49/81] 2024-07-01 moving_average/w56: 0s (elapsed 2 min)
+    [50/81] 2024-07-01 moving_average/w7: 0s (elapsed 2 min)
+    [51/81] 2024-07-01 moving_average/w91: 0s (elapsed 2 min)
+    [52/81] 2024-07-01 naive/last: 0s (elapsed 2 min)
+    [53/81] 2024-07-01 product/catboost: 21s (elapsed 3 min)
+    [54/81] 2024-07-01 product/gradient_boosting: 13s (elapsed 3 min)
+    [55/81] 2024-07-01 product/random_forest: 3s (elapsed 3 min)
+    [56/81] 2024-07-01 seasonal/ets: 3s (elapsed 3 min)
+    [57/81] 2024-07-01 seasonal/sarimax: 20s (elapsed 3 min)
+    [58/81] 2024-07-01 seasonal/xgboost_calendar: 1s (elapsed 3 min)
+    [59/81] 2024-07-01 seasonal_naive/m364: 0s (elapsed 3 min)
+    [60/81] 2024-07-01 seasonal_naive/m7: 0s (elapsed 3 min)
+    [61/81] 2024-07-01 trend/lightgbm: 1s (elapsed 3 min)
+    [62/81] 2024-07-01 trend/random_forest: 3s (elapsed 3 min)
+    [63/81] 2024-07-01 trend/xgboost: 2s (elapsed 3 min)
+    [64/81] 2024-10-01 baseline/xgboost_recursive: 2s (elapsed 3 min)
+    [65/81] 2024-10-01 moving_average/w14: 0s (elapsed 3 min)
+    [66/81] 2024-10-01 moving_average/w28: 0s (elapsed 3 min)
+    [67/81] 2024-10-01 moving_average/w56: 0s (elapsed 3 min)
+    [68/81] 2024-10-01 moving_average/w7: 0s (elapsed 3 min)
+    [69/81] 2024-10-01 moving_average/w91: 0s (elapsed 3 min)
+    [70/81] 2024-10-01 naive/last: 0s (elapsed 3 min)
+    [71/81] 2024-10-01 product/catboost: 12s (elapsed 4 min)
+    [72/81] 2024-10-01 product/gradient_boosting: 10s (elapsed 4 min)
+    [73/81] 2024-10-01 product/random_forest: 4s (elapsed 4 min)
+    [74/81] 2024-10-01 seasonal/ets: 3s (elapsed 4 min)
+    [75/81] 2024-10-01 seasonal/sarimax: 13s (elapsed 4 min)
+    [76/81] 2024-10-01 seasonal/xgboost_calendar: 2s (elapsed 4 min)
+    [77/81] 2024-10-01 seasonal_naive/m364: 0s (elapsed 4 min)
+    [78/81] 2024-10-01 seasonal_naive/m7: 0s (elapsed 4 min)
+    [79/81] 2024-10-01 trend/lightgbm: 1s (elapsed 4 min)
+    [80/81] 2024-10-01 trend/random_forest: 4s (elapsed 4 min)
+    [81/81] 2024-10-01 trend/xgboost: 2s (elapsed 4 min)
+[benchmark urban-s7] done in 4.2 min -> C:\Users\abdul\ims\ml\reports\benchmark\urban-s7
+C:\Users\abdul\ims\ml\reports\benchmark\BENCHMARK_REPORT.md

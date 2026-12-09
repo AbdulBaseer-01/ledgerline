@@ -1,0 +1,23 @@
+{
+  "steps": [
+    "Parse dates, coerce sales to numeric; drop rows with missing date/store/item/sales",
+    "Clip negative sales to 0",
+    "Sum duplicate (date, store, item) rows",
+    "Flag (not remove) outliers above Q3 + 3*IQR per series",
+    "Reindex every series onto a continuous daily calendar; missing days become 0 sales"
+  ],
+  "cleaning_report": {
+    "input_rows": 913000,
+    "missing_values_dropped": 0,
+    "duplicate_rows_merged": 0,
+    "negative_sales_clipped": 0,
+    "zero_sales_rows": 1,
+    "missing_dates_filled": 0,
+    "series": 500,
+    "date_start": "2013-01-01",
+    "date_end": "2017-12-31",
+    "outliers_flagged": 3,
+    "outlier_rule": "value > Q3 + 3*IQR of the series (flagged, not removed)",
+    "output_rows": 913000
+  }
+}

@@ -1,0 +1,30 @@
+[fc-20261207-083650] profiling and cleaning 913,000 rows
+  panel: 500 series x 1826 days (2013-01-01 .. 2017-12-31)
+  feature matrix 715,500 x 37 built in 1s
+  fold 1: train <= 2017-07-04, test 2017-07-05 .. 2017-10-02
+    seasonal_naive       WAPE  13.63%  sMAPE  15.82%  MAE   9.20  RMSE  11.94  (0s)
+    moving_average_30    WAPE  16.13%  sMAPE  17.08%  MAE  10.89  RMSE  14.35  (0s)
+    seasonal_profile     WAPE   9.70%  sMAPE  11.13%  MAE   6.55  RMSE   8.45  (0s)
+  xgboost fit on 597,500 rows in 13s, best iteration 169
+    xgboost_global       WAPE   9.50%  sMAPE  10.93%  MAE   6.41  RMSE   8.29  (15s)
+  fold 2: train <= 2017-10-02, test 2017-10-03 .. 2017-12-31
+    seasonal_naive       WAPE  15.29%  sMAPE  17.87%  MAE   8.35  RMSE  10.90  (0s)
+    moving_average_30    WAPE  21.48%  sMAPE  22.23%  MAE  11.74  RMSE  15.39  (0s)
+    seasonal_profile     WAPE  10.80%  sMAPE  12.43%  MAE   5.90  RMSE   7.62  (0s)
+  xgboost fit on 642,500 rows in 14s, best iteration 228
+    xgboost_global       WAPE  10.59%  sMAPE  12.23%  MAE   5.79  RMSE   7.50  (16s)
+  selected model: xgboost_global (pooled WAPE 9.99%)
+  refitting selected model on all data
+  xgboost fit on 715,500 rows in 13s
+[fc-20261207-083650] done in 46s -> ml\artifacts\fc-20261207-083650
+{
+  "version": "fc-20261207-083650",
+  "selected": "xgboost_global",
+  "metrics": {
+    "mae": 6.1010261209381955,
+    "rmse": 7.907212388539102,
+    "wape": 9.990428829974352,
+    "smape": 11.583925169838084,
+    "bias": 0.3179797439299736
+  }
+}

@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.pytest_cache/
+
+# Local database and environment
+backend/ims.db
+backend/ims.db-*
+.env
+.env.local
+
+# Dataset (download it; see data/README.md)
+data/raw/*.csv
+# Generated synthetic datasets (reproducible from their seed; see data/README.md)
+data/synthetic/
+
+# Logs and tool output
+*.log
+.playwright-cli/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+backend/*.db*
+backend/*.db*

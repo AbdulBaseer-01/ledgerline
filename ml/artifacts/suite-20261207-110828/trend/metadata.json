@@ -1,0 +1,555 @@
+{
+  "version": "trend-20261207-110828",
+  "suite": "suite-20261207-110828",
+  "engine": "trend",
+  "benchmark": "synthetic",
+  "model_name": "Sales Trend Intelligence 20261207-110828",
+  "trained_at": "2026-12-07T11:15:27.065671+00:00",
+  "horizon_days": 90,
+  "supported_horizons": [
+    7,
+    14,
+    30,
+    60,
+    90
+  ],
+  "duration_seconds": 462.7,
+  "validation": {
+    "scheme": "5 rolling origins, 90 days each: meta-train 1, validation 2, test 2. Each origin's model is trained only on days before it.",
+    "folds": [
+      {
+        "origin": "2023-10-09",
+        "role": "meta",
+        "train_end": "2023-10-08",
+        "test_start": "2023-10-09",
+        "test_end": "2024-01-06"
+      },
+      {
+        "origin": "2024-01-07",
+        "role": "validation",
+        "train_end": "2024-01-06",
+        "test_start": "2024-01-07",
+        "test_end": "2024-04-05"
+      },
+      {
+        "origin": "2024-04-06",
+        "role": "validation",
+        "train_end": "2024-04-05",
+        "test_start": "2024-04-06",
+        "test_end": "2024-07-04"
+      },
+      {
+        "origin": "2024-07-05",
+        "role": "test",
+        "train_end": "2024-07-04",
+        "test_start": "2024-07-05",
+        "test_end": "2024-10-02"
+      },
+      {
+        "origin": "2024-10-03",
+        "role": "test",
+        "train_end": "2024-10-02",
+        "test_start": "2024-10-03",
+        "test_end": "2024-12-31"
+      }
+    ],
+    "start": "2024-01-07",
+    "end": "2024-07-04",
+    "test_start": "2024-07-05",
+    "test_end": "2024-12-31"
+  },
+  "metrics": {
+    "mae": 9.872358453577148,
+    "rmse": 15.874536455275198,
+    "wape": 31.844629294185626,
+    "smape": 36.636635402161275,
+    "bias": 0.9016760891083337
+  },
+  "validation_metrics": {
+    "mae": 9.149800974990045,
+    "rmse": 14.44758165508924,
+    "wape": 32.64760437124407,
+    "smape": 37.53423756357911,
+    "bias": -0.9136047205996719
+  },
+  "test_metrics": {
+    "mae": 9.872358453577148,
+    "rmse": 15.874536455275198,
+    "wape": 31.844629294185626,
+    "smape": 36.636635402161275,
+    "bias": 0.9016760891083337
+  },
+  "metrics_by_horizon": {
+    "d1-7": {
+      "mae": 8.977690793654366,
+      "rmse": 14.251070357792592,
+      "wape": 29.51338551451811,
+      "smape": 34.07918091550387,
+      "bias": -0.25222760727199917
+    },
+    "d8-14": {
+      "mae": 9.278158081544749,
+      "rmse": 14.730809745132069,
+      "wape": 29.644086945019023,
+      "smape": 33.2877192300439,
+      "bias": -3.0806839380784723
+    },
+    "d15-30": {
+      "mae": 9.436490551004146,
+      "rmse": 15.248542399030143,
+      "wape": 30.77469284934662,
+      "smape": 34.78592847725509,
+      "bias": 0.5842708510673416
+    },
+    "d31-60": {
+      "mae": 9.971166359251434,
+      "rmse": 16.181525593388297,
+      "wape": 31.419267471317177,
+      "smape": 36.10523098925762,
+      "bias": -1.0242871301325356
+    },
+    "d61-90": {
+      "mae": 10.353415970064674,
+      "rmse": 16.49637486950042,
+      "wape": 33.929325840484495,
+      "smape": 39.53323666206236,
+      "bias": 4.296309622635886
+    }
+  },
+  "metrics_by_window": {
+    "7": {
+      "mae": 8.977690793654366,
+      "rmse": 14.251070357792592,
+      "wape": 29.51338551451811,
+      "smape": 34.07918091550387,
+      "bias": -0.25222760727199917,
+      "total_wape": 13.745213357451815
+    },
+    "14": {
+      "mae": 9.127924437599559,
+      "rmse": 14.492925206631554,
+      "wape": 29.579667465879524,
+      "smape": 33.683450072773894,
+      "bias": -1.6866082734046846,
+      "total_wape": 11.873484648678847
+    },
+    "30": {
+      "mae": 9.292493031415336,
+      "rmse": 14.900690207001091,
+      "wape": 30.21512239702953,
+      "smape": 34.271438555163854,
+      "bias": -0.4790679502822568,
+      "total_wape": 9.931565156271914
+    },
+    "60": {
+      "mae": 9.631829695333387,
+      "rmse": 15.554297463635232,
+      "wape": 30.82665028177734,
+      "smape": 35.188334772210744,
+      "bias": -0.7559587825393389,
+      "total_wape": 8.731599293044164
+    },
+    "90": {
+      "mae": 9.872358453577148,
+      "rmse": 15.874536455275198,
+      "wape": 31.844629294185626,
+      "smape": 36.636635402161275,
+      "bias": 0.9016760891083339,
+      "total_wape": 8.796910020422317
+    }
+  },
+  "folds_metrics": {
+    "2023-10-09": {
+      "role": "meta",
+      "mae": 10.01079970133448,
+      "rmse": 15.775942268041941,
+      "wape": 36.38165474862745,
+      "smape": 40.83318298019732,
+      "bias": 3.7413952119401808
+    },
+    "2024-01-07": {
+      "role": "validation",
+      "mae": 9.010627701383585,
+      "rmse": 13.76083298752007,
+      "wape": 33.460074637622846,
+      "smape": 38.08719713207938,
+      "bias": 4.060506506318543
+    },
+    "2024-04-06": {
+      "role": "validation",
+      "mae": 9.288974248596503,
+      "rmse": 15.103135662852324,
+      "wape": 31.896313098874558,
+      "smape": 36.98127799507884,
+      "bias": -5.513165476508807
+    },
+    "2024-07-05": {
+      "role": "test",
+      "mae": 9.328943244130508,
+      "rmse": 14.908269280694519,
+      "wape": 30.48130085605919,
+      "smape": 34.89847759897609,
+      "bias": 0.19605204854303213
+    },
+    "2024-10-03": {
+      "role": "test",
+      "mae": 10.41577366302379,
+      "rmse": 16.785270995549126,
+      "wape": 33.173552531700246,
+      "smape": 38.37479320534646,
+      "bias": 1.5894928750215305
+    }
+  },
+  "intervals": {
+    "daily": {
+      "1-7": {
+        "lo95": -0.7700450226795288,
+        "lo80": -0.517644913961482,
+        "hi80": 0.5364027972690879,
+        "hi95": 0.9242796682066742
+      },
+      "8-14": {
+        "lo95": -0.751786117405274,
+        "lo80": -0.49271241311839364,
+        "hi80": 0.568858787015143,
+        "hi95": 1.011399875929669
+      },
+      "15-30": {
+        "lo95": -0.7212098233738371,
+        "lo80": -0.505978674883562,
+        "hi80": 0.529761159464329,
+        "hi95": 0.9187912704756662
+      },
+      "31-60": {
+        "lo95": -0.7643674793029742,
+        "lo80": -0.5279056449439329,
+        "hi80": 0.5709780636574554,
+        "hi95": 1.023202467070661
+      },
+      "61-90": {
+        "lo95": -0.9043676773555125,
+        "lo80": -0.5686979685158645,
+        "hi80": 0.5888548530383497,
+        "hi95": 1.1631181619153055
+      }
+    },
+    "totals": {
+      "7": {
+        "lo95": -0.40744067894695857,
+        "lo80": -0.2671779288254088,
+        "hi80": 0.2394680873940637,
+        "hi95": 0.4077982265655084
+      },
+      "14": {
+        "lo95": -0.3330724543658602,
+        "lo80": -0.2160278788789254,
+        "hi80": 0.20753287015616984,
+        "hi95": 0.3299880355411212
+      },
+      "30": {
+        "lo95": -0.28302894068880197,
+        "lo80": -0.19614532367435752,
+        "hi80": 0.16791284893755534,
+        "hi95": 0.3003027497174055
+      },
+      "60": {
+        "lo95": -0.2634670990969188,
+        "lo80": -0.17079590205785186,
+        "hi80": 0.1619919320936183,
+        "hi95": 0.2715660844037727
+      },
+      "90": {
+        "lo95": -0.277471420643698,
+        "lo80": -0.18456385871544587,
+        "hi80": 0.15762219243512932,
+        "hi95": 0.2679714305226201
+      }
+    },
+    "method": "Empirical quantiles of relative holdout error (actual - forecast) / forecast"
+  },
+  "interval_coverage": {
+    "coverage80": 80.0,
+    "coverage95": 95.0,
+    "oos_coverage80": 82.17824074074075,
+    "oos_coverage95": 95.88194444444444
+  },
+  "training": {
+    "records": 263040,
+    "series": 240,
+    "stores": 8,
+    "items": 30,
+    "train_start": "2022-01-01",
+    "train_end": "2024-12-31",
+    "has_known_covariate": true,
+    "has_categories": true
+  },
+  "dataset": {
+    "name": "Synthetic retail demand (seed 42)",
+    "source": "Generated by forecasting.datasets (retail-1.0)",
+    "retrieved_from": "..\\data\\synthetic\\retail-s42",
+    "synthetic": true,
+    "kind": "synthetic_retail",
+    "key": "retail-s42",
+    "sha256": "7bd46efa5a0f671ba6083baf460f323b6cb84683e69dd9228e6542b239d1f9b4",
+    "benchmark": "synthetic",
+    "profile": {
+      "records": 263040,
+      "date_start": "2022-01-01",
+      "date_end": "2024-12-31",
+      "days": 1096,
+      "stores": 8,
+      "items": 30,
+      "series": 240,
+      "columns": [
+        "date",
+        "store",
+        "item",
+        "sales"
+      ],
+      "total_units": 6936954,
+      "daily_sales_mean": 26.37223996350365,
+      "daily_sales_std": 23.906699890930252,
+      "daily_sales_min": 0.0,
+      "daily_sales_max": 381.0,
+      "yearly_units": {
+        "2022": 2055801,
+        "2023": 2289737,
+        "2024": 2591416
+      },
+      "monthly_points": 36,
+      "cleaning": {
+        "input_rows": 263040,
+        "missing_values_dropped": 0,
+        "duplicate_rows_merged": 0,
+        "negative_sales_clipped": 0,
+        "zero_sales_rows": 2321,
+        "missing_dates_filled": 0,
+        "series": 240,
+        "date_start": "2022-01-01",
+        "date_end": "2024-12-31",
+        "outliers_flagged": 436,
+        "outlier_rule": "value > Q3 + 3*IQR of the series (flagged, not removed)",
+        "output_rows": 263040
+      }
+    }
+  },
+  "environment": {
+    "python": "3.14.8",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "sklearn": "1.9.1",
+    "xgboost": "3.4.1",
+    "lightgbm": "4.7.0",
+    "catboost": "1.2.10",
+    "statsmodels": "0.15.0"
+  },
+  "production_rank": 3,
+  "production_selected": false,
+  "title": "Sales Trend Intelligence",
+  "summary": "Momentum and trajectory: recent levels, growth and decline, smoothed trends and volatility.",
+  "selected_candidate": "xgboost",
+  "algorithm": "XGBoost on trend features",
+  "description": "Direct multi-horizon XGBoost on lags, rolling means, momentum and growth.",
+  "params": {
+    "rounds": 184
+  },
+  "features": [
+    "h",
+    "dayofweek",
+    "is_holiday",
+    "dow_index",
+    "level_91",
+    "lag_1",
+    "lag_7",
+    "mean_7",
+    "mean_14",
+    "mean_28",
+    "mean_56",
+    "mean_182",
+    "mean_364",
+    "ewm_7",
+    "ewm_28",
+    "ratio_7_28",
+    "ratio_28_91",
+    "ratio_91_364",
+    "yoy_91",
+    "slope_91",
+    "std_28",
+    "cv_28",
+    "dow_mean_8w",
+    "known_t"
+  ],
+  "feature_descriptions": {
+    "h": "Days ahead of the forecast origin (1-90)",
+    "dayofweek": "Weekday of the target day (0 = Monday)",
+    "is_holiday": "Target day is a US federal holiday (proxy calendar)",
+    "dow_index": "This series' demand on the target weekday vs its mean, last 52 weeks",
+    "level_91": "Mean daily units over the 91 days before the origin (the scale every row is divided by)",
+    "lag_1": "Units on the day before the origin (relative to level)",
+    "lag_7": "Units 7 days before the origin (relative to level)",
+    "mean_7": "Mean of the last 7 days (relative)",
+    "mean_14": "Mean of the last 14 days (relative)",
+    "mean_28": "Mean of the last 28 days (relative)",
+    "mean_56": "Mean of the last 56 days (relative)",
+    "mean_182": "Mean of the last 182 days (relative)",
+    "mean_364": "Mean of the last 364 days (relative)",
+    "ewm_7": "Exponentially weighted mean, span 7 days (relative)",
+    "ewm_28": "Exponentially weighted mean, span 28 days (relative)",
+    "ratio_7_28": "Last 7 days vs last 28 days (short-term momentum)",
+    "ratio_28_91": "Last 28 days vs last 91 days (medium-term momentum)",
+    "ratio_91_364": "Last 91 days vs last 364 days (long-term momentum)",
+    "yoy_91": "Last 91 days vs the same 91 days one year earlier",
+    "slope_91": "Least-squares slope over the last 91 days, as a share of the level per 91 days",
+    "std_28": "Standard deviation of the last 28 days (relative)",
+    "cv_28": "Coefficient of variation of the last 28 days",
+    "dow_mean_8w": "Mean units on the target weekday over the last 8 weeks (relative to level)",
+    "known_t": "Known-in-advance covariate on the target day (promotion depth / planned work)"
+  },
+  "feature_importance": {
+    "known_t": 0.21827861747994504,
+    "is_holiday": 0.11992795065018516,
+    "dayofweek": 0.09142377261602794,
+    "ewm_28": 0.08506538005570091,
+    "mean_364": 0.07214140918903578,
+    "slope_91": 0.06340152793899748,
+    "dow_index": 0.048506587924460276,
+    "ratio_91_364": 0.04757769796094931,
+    "mean_28": 0.03901471212139246,
+    "h": 0.031645190088619254,
+    "mean_182": 0.02442179070570242,
+    "dow_mean_8w": 0.023274745878855682,
+    "yoy_91": 0.018685983563534854,
+    "mean_56": 0.018497215652827977,
+    "ratio_28_91": 0.017804032257959367,
+    "mean_14": 0.0166874547179321,
+    "level_91": 0.009580837598371646,
+    "ewm_7": 0.009498213453211685,
+    "std_28": 0.009082620065967068,
+    "cv_28": 0.007303752963631425,
+    "lag_1": 0.007249314364974627,
+    "ratio_7_28": 0.007194540024528429,
+    "mean_7": 0.007125343222638008,
+    "lag_7": 0.006611309504551103
+  },
+  "comparison": {
+    "lightgbm": {
+      "algorithm": "LightGBM on trend features",
+      "overall": {
+        "mae": 9.152414786308798,
+        "rmse": 14.441193892721985,
+        "wape": 32.65693076840495,
+        "smape": 37.35621255097569,
+        "bias": -0.7629359902856178
+      },
+      "folds": [
+        {
+          "mae": 9.014500644348436,
+          "rmse": 13.790668957919184,
+          "wape": 33.47445642821123,
+          "smape": 38.047555656449966,
+          "bias": 4.0368798437985935
+        },
+        {
+          "mae": 9.290328928269156,
+          "rmse": 15.063652006982426,
+          "wape": 31.900964773626928,
+          "smape": 36.664869445501424,
+          "bias": -5.201325792783696
+        }
+      ],
+      "by_horizon": {},
+      "fold_dates": [
+        "2024-01-07",
+        "2024-04-06"
+      ],
+      "description": "Direct multi-horizon LightGBM on lags, rolling means, momentum and growth.",
+      "fit_seconds": 9.6
+    },
+    "xgboost": {
+      "algorithm": "XGBoost on trend features",
+      "overall": {
+        "mae": 9.149800974990045,
+        "rmse": 14.44758165508924,
+        "wape": 32.64760437124407,
+        "smape": 37.53423756357911,
+        "bias": -0.9136047205996719
+      },
+      "folds": [
+        {
+          "mae": 9.010627701383585,
+          "rmse": 13.76083298752007,
+          "wape": 33.460074637622846,
+          "smape": 38.08719713207938,
+          "bias": 4.060506506318543
+        },
+        {
+          "mae": 9.288974248596503,
+          "rmse": 15.103135662852324,
+          "wape": 31.896313098874558,
+          "smape": 36.98127799507884,
+          "bias": -5.513165476508807
+        }
+      ],
+      "by_horizon": {},
+      "fold_dates": [
+        "2024-01-07",
+        "2024-04-06"
+      ],
+      "description": "Direct multi-horizon XGBoost on lags, rolling means, momentum and growth.",
+      "fit_seconds": 12.0
+    },
+    "random_forest": {
+      "algorithm": "Random forest on trend features",
+      "overall": {
+        "mae": 9.266622829039703,
+        "rmse": 14.72122547312131,
+        "wape": 33.06443897599159,
+        "smape": 37.47584959343045,
+        "bias": -1.2619120293928476
+      },
+      "folds": [
+        {
+          "mae": 9.291169918097005,
+          "rmse": 14.382214372421709,
+          "wape": 34.50184040814667,
+          "smape": 38.75300677213067,
+          "bias": 4.045215600863403
+        },
+        {
+          "mae": 9.2420757399824,
+          "rmse": 15.052603383025073,
+          "wape": 31.735273841515035,
+          "smape": 36.19869241473025,
+          "bias": -6.169413060456755
+        }
+      ],
+      "by_horizon": {},
+      "fold_dates": [
+        "2024-01-07",
+        "2024-04-06"
+      ],
+      "description": "Direct multi-horizon random forest on lags, rolling means, momentum and growth.",
+      "fit_seconds": 34.4
+    }
+  },
+  "fit": {
+    "seconds": 19.212039709091187,
+    "best_iterations": [
+      252,
+      98,
+      176,
+      191,
+      160
+    ],
+    "train_rows": [
+      76080,
+      94080,
+      57600,
+      112560,
+      131760
+    ],
+    "final_seconds": 2.7
+  },
+  "leakage_guard": "Features for a forecast from origin a use sales on days < a only; candidate selection uses validation origins, test origins are scored once."
+}

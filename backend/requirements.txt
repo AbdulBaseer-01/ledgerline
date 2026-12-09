@@ -1,0 +1,22 @@
+alembic==1.20.1
+bcrypt==5.1.0
+email-validator>=2.2
+fastapi==0.165.2
+holidays==0.110
+httpx==0.29.0
+joblib==1.6.0
+numpy==2.5.5
+pandas==3.1.2
+pydantic==2.14.4
+pydantic-settings==2.16.4
+PyJWT==2.15.1
+pytest==9.2.0
+python-multipart==0.0.34
+scikit-learn==1.9.1
+SQLAlchemy==2.1.10
+uvicorn[standard]==0.55.0
+xgboost==3.4.1
+lightgbm==4.7.0
+catboost==1.2.10
+statsmodels==0.15.0
+-e ../ml
