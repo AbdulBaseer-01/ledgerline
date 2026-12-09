@@ -27,3 +27,4 @@ Thumbs.db
 .idea/
 backend/*.db*
 backend/*.db*
+ims-frontend/.env

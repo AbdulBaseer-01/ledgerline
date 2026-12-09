@@ -1,0 +1,108 @@
+@import "tailwindcss";
+
+/*
+  Ledgerline design tokens.
+  Warm neutral paper, white working surfaces, one ink-blue accent.
+  Status colours are reserved for stock state and always ship with an icon + label.
+*/
+@theme inline {
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+
+  --color-paper: #f6f5f2;
+  --color-surface: #ffffff;
+  --color-sunken: #f1f0ec;
+  --color-line: #e4e2dc;
+  --color-line-strong: #d3d0c8;
+  --color-ink: #1b1d22;
+  --color-ink-2: #4a4d55;
+  --color-ink-3: #7a7d86;
+  --color-accent: #1b64be;
+  --color-accent-hover: #1757ac;
+  --color-accent-soft: #e8f0fb;
+  --color-nav: #15171c;
+  --color-nav-2: #23262d;
+  --color-nav-ink: #c9ccd3;
+
+  /* status: good / warning / critical; info for overstock */
+  --color-good: #0aac23;
+  --color-good-ink: #0b6b1d;
+  --color-good-soft: #e7f6ea;
+  --color-warn: #fbb315;
+  --color-warn-ink: #8a5a00;
+  --color-warn-soft: #fef5e1;
+  --color-crit: #dc3c3d;
+  --color-crit-ink: #a52627;
+  --color-crit-soft: #fcebeb;
+  --color-info: #6a4ce2;
+  --color-info-ink: #4b33b0;
+  --color-info-soft: #f0edfc;
+
+  /* chart series (validated categorical order) */
+  --color-s1: #257de0;
+  --color-s2: #f47230;
+  --color-s3: #00b894;
+  --color-s4: #f2a600;
+  --color-s5: #ee7fac;
+  --color-s6: #008a17;
+}
+
+html {
+  background: var(--color-paper);
+  color: var(--color-ink);
+}
+
+body {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+}
+
+.num {
+  font-variant-numeric: tabular-nums;
+}
+.mono {
+  font-family: var(--font-mono);
+  font-size: 0.94em;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+dialog::backdrop {
+  background: rgb(21 23 28 / 0.45);
+}
+
+/* recharts: keep chart chrome recessive */
+.recharts-cartesian-grid line {
+  stroke: #ebe9e4;
+}
+.recharts-text {
+  fill: var(--color-ink-3);
+  font-size: 11px;
+}
+.recharts-surface:focus,
+.recharts-wrapper:focus,
+.recharts-sector:focus {
+  outline: none;
+}
+
+@keyframes pulse-soft {
+  50% {
+    opacity: 0.55;
+  }
+}
+.skeleton {
+  background: var(--color-sunken);
+  border-radius: 4px;
+  animation: pulse-soft 1.4s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skeleton {
+    animation: none;
+  }
+}
